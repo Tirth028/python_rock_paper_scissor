@@ -32,6 +32,7 @@ This beginner-friendly project demonstrates the use of conditional statements, u
 - Scissor vs Paper → ✂️ Scissor wins
 
 ## Sample Output
+
 -Enter your move = Rock, Paper, Scissor = Rock
 -User choice = Rock, Computer choice = Paper
 -Paper covers Rock = Computer Win
@@ -42,6 +43,3 @@ This beginner-friendly project demonstrates the use of conditional statements, u
 -Generating random values using random.choice()
 -Writing structured program logic
 -Building a mini command-line game
-
-```bash
-git clone https://github.com/your-username/rock-paper-scissor-python.git
